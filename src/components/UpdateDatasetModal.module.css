@@ -1,0 +1,71 @@
+.desc {
+  font-size: 13px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.steps {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 16px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+}
+
+.step {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  transition: color 0.2s;
+}
+
+.stepDot {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.done {
+  color: var(--green-accent);
+}
+.done .stepDot {
+  background: rgba(63,185,80,0.15);
+  color: var(--green-primary);
+  border: 1px solid rgba(63,185,80,0.3);
+}
+
+.active {
+  color: var(--blue);
+}
+.active .stepDot {
+  background: rgba(88,166,255,0.15);
+  border: 1px solid rgba(88,166,255,0.3);
+}
+
+.pending {
+  color: var(--text-muted);
+}
+.pending .stepDot {
+  background: var(--bg-hover);
+  border: 1px solid var(--border);
+}
+
+.successBanner {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 14px;
+  background: rgba(63,185,80,0.1);
+  border: 1px solid rgba(63,185,80,0.25);
+  border-radius: var(--radius-sm);
+  color: var(--green-accent);
+  font-size: 13px;
+  font-weight: 500;
+}
